@@ -1,24 +1,34 @@
-# Hi, I'm Aman Kachaganov
+# Hi, I'm Aman Kachaganov 👋
 
-**Forward Deployed AI Engineer & Systems Automation Architect** · CEO at **Jed.ai tech**
-Based in Bishkek (UTC+6) · Daily live overlap with US East (`08:00–12:00 ET`) & Europe (`14:00–18:00 CET`) · Available for Remote B2B Contractor / Deel / Remote.com EOR roles.
+**Forward Deployed AI Engineer · Systems Automation Architect · CEO @ Jed.ai tech**
 
-- **Portfolio & 1-Page ATS Resume:** [aman-cv-sandy.vercel.app](https://aman-cv-sandy.vercel.app/)
-- **LinkedIn:** [linkedin.com/in/aman-kachaganov](https://www.linkedin.com/in/aman-kachaganov/)
-- **X (Twitter):** [@amankachaganov](https://x.com/amankachaganov)
-- **Email:** aman.kachaganov1@gmail.com
+I replace fragile AI demos with deterministic, auditable Python systems — backed by fail-closed risk states, hard `$0` spend gates, human-in-the-loop approval queues, and automated tests.
+
+[![Portfolio & ATS Resume](https://img.shields.io/badge/Portfolio_%26_ATS_PDF-aman--cv--sandy.vercel.app-0F766E?style=flat-square)](https://aman-cv-sandy.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aman--kachaganov-0A66C2?style=flat-square)](https://www.linkedin.com/in/aman-kachaganov/)
+[![Threads](https://img.shields.io/badge/Threads-@amancre.ai-111827?style=flat-square)](https://www.threads.com/@amancre.ai)
+[![X](https://img.shields.io/badge/X-@amankachaganov-111827?style=flat-square)](https://x.com/amankachaganov)
 
 ---
 
-### How I Build Production AI
-I replace fragile prompt demos with **plain Python, FastAPI, PostgreSQL/SQLite, Pydantic v2, and n8n** backed by deterministic state machines, explicit budget guardrails, and human-in-the-loop queues.
+### Featured Open-Source & Architecture Work
 
-### Selected Systems & Architectures
-- **AI Career OS *(Live Internal System, 2026)*** — Local-first Python 3.12 / FastAPI / SQLite autopilot integrating LinkedIn Posts & Images API, X API v2, DeepSeek JSON-mode with hard monthly budget caps, HMAC-SHA256 secured Telegram Mini App with Russian neural voice briefings, automated ingestion across 10 public ATS/remote APIs, and 37 automated `pytest` tests.
-- **Jed.ai tech *(Jan 2023 – Present)*** — Leading AI workflow automation across sales, HR screening, support, CRM pipelines, and P&L analytics, including hospitality acquisition/operations automation and enterprise e-document SaaS regulatory localization.
-- **Project HBM *(v1.1 Architecture Pack, 2026)*** — Modular multi-agent YouTube production harness: 21 agent contracts (`A01–A21`), 25 n8n workflow scaffolds with Docker Compose, 35-table PostgreSQL/Supabase migration, and a `$0` no-spend RunPod GPU job contract (`public_publish_workflow: null`).
-- **Real Estate AI Underwriter KG *(90-Doc Engineering Spec v1.0, 2026)*** — 9-domain FastAPI core + isolated local RU/KY OCR worker (`PDFium` + `Tesseract`) and deterministic 4-state risk engine (`RED / YELLOW / GRAY / GREEN`) where missing documents explicitly stay `GRAY`.
-- **Consumer Telegram Mini App & Stars Billing Pilot *(Pre-Launch Spec, 2026)*** — Single-backend React/TS + FastAPI + PostgreSQL transactional outbox with idempotent Telegram Stars (`XTR`) billing/refunds and LLM rewriting isolated behind a 5-second timeout fallback onto 243 deterministic rules.
+- **[`fail-closed-ai-guardrails`](https://github.com/amankachaganov1-collab/fail-closed-ai-guardrails)** [![CI](https://github.com/amankachaganov1-collab/fail-closed-ai-guardrails/actions/workflows/ci.yml/badge.svg)](https://github.com/amankachaganov1-collab/fail-closed-ai-guardrails/actions)
+  Deterministic Python 3.12 + Pydantic v2 + FastAPI library implementing a 4-state `RiskEngine` (`RED / YELLOW / GRAY / GREEN`), SQLite `$0` `BudgetGate` with model allowlists, and wall-clock LLM timeout fallback (`pytest` CI passing on Python 3.11 & 3.12).
+- **[`aman-cv-site`](https://github.com/amankachaganov1-collab/aman-cv-site)** — Live Executive CV + Interactive Risk Engine Simulator + 1-Page ATS Resume ([aman-cv-sandy.vercel.app](https://aman-cv-sandy.vercel.app/)).
+- **AI Career OS (Live 24/7 on Fly.io)** — Python/FastAPI/SQLite autopilot integrating official LinkedIn Posts/Images API, Meta Threads API (`topic_tag` + signed HTTPS media), X API v2, 38+ public ATS remote job feeds, and a zero-trust HMAC-authenticated Telegram Mini App + neural voice assistant (43 automated `pytest` tests).
+- **Project HBM & Real Estate AI Underwriter KG (Completed Architecture Packs)** — 21 agent contracts / 25 n8n workflow scaffolds / 35-table Postgres schema (`$0` RunPod GPU gate) and 90-document 9-domain FastAPI + isolated RU/KY OCR specification.
+
+---
 
 ### Core Stack
-`Python 3.12` · `FastAPI` · `Pydantic v2` · `PostgreSQL` · `SQLite` · `n8n` · `Docker` · `OpenAI / Claude / DeepSeek / Gemini` · `RAG & OCR` · `OAuth 2.0 PKCE` · `HMAC-SHA256` · `pytest`
+
+`Python 3.12` · `FastAPI` · `Pydantic v2` · `PostgreSQL` · `SQLite` · `Docker` · `Fly.io` · `n8n` · `Claude / DeepSeek / OpenAI` · `OAuth 2.0 PKCE` · `Tesseract / PDFium OCR` · `pytest`
+
+---
+
+### Collaboration
+
+- **Base:** Bishkek, Kyrgyzstan (`UTC+6` — daily live overlap with US East `08:00–12:00 ET` and EU `14:00–18:00 CET`)
+- **Open to:** Full-time Remote US/EU roles (B2B Contractor / Deel / Remote.com EOR) & Fractional AI Systems Architecture
+- **Contact:** `aman.kachaganov1@gmail.com`
