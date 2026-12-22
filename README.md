@@ -1,34 +1,22 @@
-# Hi, I'm Aman Kachaganov 👋
+### Aman Kachaganov
 
-**Forward Deployed AI Engineer · Systems Automation Architect · CEO @ Jed.ai tech**
+Forward Deployed AI Engineer and CEO of Jed.ai tech. Bishkek, UTC+6, working remotely with US and EU teams.
 
-I replace fragile AI demos with deterministic, auditable Python systems — backed by fail-closed risk states, hard `$0` spend gates, human-in-the-loop approval queues, and automated tests.
+I build AI systems that stay inside hard limits: budget gates, human approval, deterministic fallbacks, and tests that decide pass or fail.
 
-[![Portfolio & ATS Resume](https://img.shields.io/badge/Portfolio_%26_ATS_PDF-aman--cv--sandy.vercel.app-0F766E?style=flat-square)](https://aman-cv-sandy.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aman--kachaganov-0A66C2?style=flat-square)](https://www.linkedin.com/in/aman-kachaganov/)
-[![Threads](https://img.shields.io/badge/Threads-@amancre.ai-111827?style=flat-square)](https://www.threads.com/@amancre.ai)
-[![X](https://img.shields.io/badge/X-@amankachaganov-111827?style=flat-square)](https://x.com/amankachaganov)
+**Open source**
 
----
+- [fail-closed-ai-guardrails](https://github.com/amankachaganov1-collab/fail-closed-ai-guardrails): a 4-state risk engine, a SQLite budget gate that starts at $0, and a timeout wrapper with a deterministic fallback. MIT, Python 3.12, Pydantic v2, CI on 3.11 and 3.12.
 
-### Featured Open-Source & Architecture Work
+**Running in production**
 
-- **[`fail-closed-ai-guardrails`](https://github.com/amankachaganov1-collab/fail-closed-ai-guardrails)** [![CI](https://github.com/amankachaganov1-collab/fail-closed-ai-guardrails/actions/workflows/ci.yml/badge.svg)](https://github.com/amankachaganov1-collab/fail-closed-ai-guardrails/actions)
-  Deterministic Python 3.12 + Pydantic v2 + FastAPI library implementing a 4-state `RiskEngine` (`RED / YELLOW / GRAY / GREEN`), SQLite `$0` `BudgetGate` with model allowlists, and wall-clock LLM timeout fallback (`pytest` CI passing on Python 3.11 & 3.12).
-- **[`aman-cv-site`](https://github.com/amankachaganov1-collab/aman-cv-site)** — Live Executive CV + Interactive Risk Engine Simulator + 1-Page ATS Resume ([aman-cv-sandy.vercel.app](https://aman-cv-sandy.vercel.app/)).
-- **AI Career OS (Live 24/7 on Fly.io)** — Python/FastAPI/SQLite autopilot integrating official LinkedIn Posts/Images API, Meta Threads API (`topic_tag` + signed HTTPS media), X API v2, 38+ public ATS remote job feeds, and a zero-trust HMAC-authenticated Telegram Mini App + neural voice assistant (43 automated `pytest` tests).
-- **Project HBM & Real Estate AI Underwriter KG (Completed Architecture Packs)** — 21 agent contracts / 25 n8n workflow scaffolds / 35-table Postgres schema (`$0` RunPod GPU gate) and 90-document 9-domain FastAPI + isolated RU/KY OCR specification.
+- [StealRadar](https://stealradar.app): live sneaker deals for EU, UK and US shoppers. FastAPI, SQLite, Awin feeds, geo-routing, click attribution. 107 tests.
+- AI Career OS: a 24/7 system on Fly.io that finds roles and grants, checks every claim against a fact registry, and publishes through the official LinkedIn, X and Threads APIs. 90+ tests.
 
----
+**Private code, happy to walk through it**
 
-### Core Stack
+- Bet Syndicate: a Dixon-Coles forecasting engine for football markets with a walk-forward backtest on 3,955 matches. The market beat my model on log-loss (0.9855 vs 1.0199), and the engine is built around that result.
 
-`Python 3.12` · `FastAPI` · `Pydantic v2` · `PostgreSQL` · `SQLite` · `Docker` · `Fly.io` · `n8n` · `Claude / DeepSeek / OpenAI` · `OAuth 2.0 PKCE` · `Tesseract / PDFium OCR` · `pytest`
+**Stack:** Python, FastAPI, Pydantic v2, SQLite, PostgreSQL, n8n, Docker, Fly.io, Claude, DeepSeek, OpenAI
 
----
-
-### Collaboration
-
-- **Base:** Bishkek, Kyrgyzstan (`UTC+6` — daily live overlap with US East `08:00–12:00 ET` and EU `14:00–18:00 CET`)
-- **Open to:** Full-time Remote US/EU roles (B2B Contractor / Deel / Remote.com EOR) & Fractional AI Systems Architecture
-- **Contact:** `aman.kachaganov1@gmail.com`
+[Portfolio](https://aman-cv-sandy.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aman-kachaganov/) · [X](https://x.com/amankachaganov) · aman.kachaganov1@gmail.com
